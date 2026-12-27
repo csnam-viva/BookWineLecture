@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker>
+  </defs>
+  <rect width="760" height="330" fill="#fff"/>
+  <text x="380" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#333">포도가 와인이 되기까지</text>
+  <!-- common -->
+  <g font-size="14" text-anchor="middle">
+    <rect x="20" y="135" width="110" height="56" rx="10" fill="#e8f0d8" stroke="#7a9a4a"/>
+    <text x="75" y="160" fill="#333">수확</text><text x="75" y="178" font-size="11" fill="#666">당도·산도 균형</text>
+    <rect x="160" y="135" width="110" height="56" rx="10" fill="#e8f0d8" stroke="#7a9a4a"/>
+    <text x="215" y="160" fill="#333">줄기 제거</text><text x="215" y="178" font-size="11" fill="#666">살짝 으깨기</text>
+    <!-- red path -->
+    <rect x="310" y="60" width="130" height="60" rx="10" fill="#f3d6db" stroke="#8b1e3f"/>
+    <text x="375" y="85" fill="#8b1e3f" font-weight="bold">레드: 껍질째 발효</text><text x="375" y="104" font-size="11" fill="#666">색·탄닌이 우러남</text>
+    <rect x="470" y="60" width="110" height="60" rx="10" fill="#f3d6db" stroke="#8b1e3f"/>
+    <text x="525" y="85" fill="#8b1e3f">압착</text><text x="525" y="104" font-size="11" fill="#666">껍질 걸러내기</text>
+    <!-- white path -->
+    <rect x="310" y="205" width="130" height="60" rx="10" fill="#fbf3cf" stroke="#b8962e"/>
+    <text x="375" y="230" fill="#8a6d12" font-weight="bold">화이트: 먼저 압착</text><text x="375" y="249" font-size="11" fill="#666">즙만 남김</text>
+    <rect x="470" y="205" width="110" height="60" rx="10" fill="#fbf3cf" stroke="#b8962e"/>
+    <text x="525" y="230" fill="#8a6d12">즙만 발효</text><text x="525" y="249" font-size="11" fill="#666">낮은 온도</text>
+    <!-- end -->
+    <rect x="610" y="110" width="130" height="50" rx="10" fill="#e3e6f0" stroke="#4a5a8a"/>
+    <text x="675" y="132" fill="#333">숙성</text><text x="675" y="150" font-size="11" fill="#666">스테인리스 / 오크통</text>
+    <rect x="610" y="185" width="130" height="50" rx="10" fill="#e3e6f0" stroke="#4a5a8a"/>
+    <text x="675" y="207" fill="#333">정제·병입</text><text x="675" y="225" font-size="11" fill="#666">맑게 걸러 병에</text>
+  </g>
+  <g stroke="#555" stroke-width="1.6" fill="none" marker-end="url(#a)">
+    <path d="M130,163 L156,163"/>
+    <path d="M270,155 C290,140 290,95 306,92"/>
+    <path d="M270,172 C290,190 290,232 306,235"/>
+    <path d="M440,90 L466,90"/>
+    <path d="M440,235 L466,235"/>
+    <path d="M580,90 C600,95 600,125 606,132"/>
+    <path d="M580,235 C600,230 600,155 606,145"/>
+    <path d="M675,160 L675,181"/>
+  </g>
+  <text x="380" y="310" text-anchor="middle" font-size="12" fill="#666">발효: 효모가 당분을 알코올과 이산화탄소로 바꿈 (보통 1~3주)</text>
+</svg>

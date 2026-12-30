@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+<rect width="760" height="520" fill="#fff"/>
+<text x="380" y="32" text-anchor="middle" font-size="20" font-weight="bold" fill="#333">레드 품종, 가벼운 것부터 묵직한 것까지</text>
+<line x1="170" y1="55" x2="170" y2="470" stroke="#e5e5e5"/>
+<text x="170" y="495" text-anchor="middle" font-size="13" fill="#666">가벼움</text>
+<line x1="445" y1="55" x2="445" y2="470" stroke="#e5e5e5"/>
+<text x="445" y="495" text-anchor="middle" font-size="13" fill="#666">중간</text>
+<line x1="720" y1="55" x2="720" y2="470" stroke="#e5e5e5"/>
+<text x="720" y="495" text-anchor="middle" font-size="13" fill="#666">묵직함</text>
+<text x="155" y="80" text-anchor="end" font-size="14" fill="#333">피노 누아</text>
+<rect x="170" y="66" width="28" height="18" rx="9" fill="#c0485f"/>
+<text x="155" y="120" text-anchor="end" font-size="14" fill="#333">가메</text>
+<rect x="170" y="106" width="55" height="18" rx="9" fill="#c75468"/>
+<text x="155" y="160" text-anchor="end" font-size="14" fill="#333">그르나슈</text>
+<rect x="170" y="146" width="138" height="18" rx="9" fill="#b0405a"/>
+<text x="155" y="200" text-anchor="end" font-size="14" fill="#333">메를로</text>
+<rect x="170" y="186" width="275" height="18" rx="9" fill="#962f4b"/>
+<text x="155" y="240" text-anchor="end" font-size="14" fill="#333">산지오베제</text>
+<rect x="170" y="226" width="275" height="18" rx="9" fill="#9b3550"/>
+<text x="155" y="280" text-anchor="end" font-size="14" fill="#333">템프라니요</text>
+<rect x="170" y="266" width="302" height="18" rx="9" fill="#8e2d48"/>
+<text x="155" y="320" text-anchor="end" font-size="14" fill="#333">카베르네 소비뇽</text>
+<rect x="170" y="306" width="468" height="18" rx="9" fill="#5e1230"/>
+<text x="155" y="360" text-anchor="end" font-size="14" fill="#333">시라/쉬라즈</text>
+<rect x="170" y="346" width="468" height="18" rx="9" fill="#56102c"/>
+<text x="155" y="400" text-anchor="end" font-size="14" fill="#333">말벡</text>
+<rect x="170" y="386" width="454" height="18" rx="9" fill="#4a0d27"/>
+<text x="155" y="440" text-anchor="end" font-size="14" fill="#333">네비올로</text>
+<rect x="170" y="426" width="495" height="18" rx="9" fill="#a64a3a"/>
+<text x="380" y="515" text-anchor="middle" font-size="11" fill="#888">막대 색은 와인 색의 진하기를 대략 나타냄. 네비올로는 색은 옅지만 탄닌이 매우 강함</text>
+</svg>
